@@ -2,10 +2,10 @@
 
 # ⚡ WarpDrop
 
-### Ultra-Fast, Zero-Cloud P2P File, Folder & Chat Sharing for Windows PC & Android
+### Ultra-Fast, Zero-Cloud P2P File, Folder & Chat Sharing for Windows, Linux, Raspberry Pi & Android
 
 [![Android on Google Play](https://img.shields.io/badge/Google%20Play-Get%20Android%20App-0284C7?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.BestDevelopers.WarpDrop)
-[![Platform](https://img.shields.io/badge/Platform-Windows%20%26%20Android-0F172A?style=for-the-badge)](#downloads)
+[![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20Raspberry%20Pi%20%7C%20Android-0F172A?style=for-the-badge)](#downloads)
 [![Security](https://img.shields.io/badge/Encryption-mTLS%201.3%20%2B%20BLAKE3-10B981?style=for-the-badge)](#security--privacy)
 
 </div>
@@ -20,7 +20,10 @@ This repository contains the official release files for **WarpDrop v1.0.0**:
 | :--- | :--- |
 | **`README.md`** | Documentation, download links, and quick-start guide. |
 | **`Android_App_URL.txt`** | Direct Google Play Store download link for the Android mobile app. |
-| **`WarpDrop_1.0.0_x64-setup.exe`** *(or `WarpDrop.exe`)* | Official Windows Desktop executable for PC ↔ Android transfers. |
+| **`WarpDrop_1.0.0_x64-setup.exe`** *(or `WarpDrop.exe`)* | Official Windows Desktop executable for PC ↔ Android/Desktop transfers. |
+| **`WarpDrop_1.0.0_linux_amd64.deb`** | Debian / Ubuntu (`x86_64`) installer package for Linux desktops. |
+| **`WarpDrop_1.0.0_linux_amd64.AppImage`** | Portable Linux (`x86_64`) AppImage (works across distributions). |
+| **`WarpDrop_1.0.0_raspberrypi_arm64.deb`** | Raspberry Pi OS / Ubuntu (`aarch64` / ARM64) `.deb` package. |
 
 ---
 
@@ -32,6 +35,16 @@ This repository contains the official release files for **WarpDrop v1.0.0**:
 
 - **💻 Windows PC Application:**  
   Download the `.exe` file directly from this repository (`WarpDrop_1.0.0_x64-setup.exe` / `WarpDrop.exe`) and run it on Windows 10/11 (64-bit).
+
+- **🐧 Linux (`x86_64`) Application:**  
+  - **Debian / Ubuntu / Mint:** `sudo apt install ./WarpDrop_1.0.0_linux_amd64.deb`
+  - **Any Linux Distro:** `chmod +x WarpDrop_1.0.0_linux_amd64.AppImage && ./WarpDrop_1.0.0_linux_amd64.AppImage`
+
+- **🍓 Raspberry Pi (`ARM64 / aarch64`):**  
+  Install on 64-bit Raspberry Pi OS / Ubuntu:
+  `sudo apt install ./WarpDrop_1.0.0_raspberrypi_arm64.deb`
+
+> **Note:** Currently, **iOS** and **macOS (Mac)** are not supported.
 
 ---
 
